@@ -1,6 +1,24 @@
 {
   "visible": [
     {
+      "title": "Azure Cost Optimization: 80% Cost Reduction Through Resource Auditing",
+      "challenge": "Azure subscription projected $40/month costs from oversized VM (Standard_B2ms) and unused services like Function Apps, Cosmos DB, and App Service plans that were never deployed but still accumulating charges",
+      "solution": "Performed systematic resource audit using Azure CLI, identified waste (unused Function Apps with zero executions, duplicate Cosmos DBs, oversized compute), downsized VM to Standard_B1s, and implemented manual start/stop strategy. Reduced monthly costs from $40 to $6-11 total across both IT-Bot and cloud-resume projects",
+      "date": "June 18, 2025"
+    },
+    {
+      "title": "Enterprise IT Automation: AI-Powered Password Reset System",
+      "challenge": "Built proof-of-concept IT automation bot requiring integration with both Okta and Azure AD, secure password generation meeting complex requirements, domain-based routing, and proper API permissions for enterprise-level access",
+      "solution": "Developed Node.js API with Docker deployment, implemented domain detection logic, fixed password complexity requirements for Okta compliance, configured Azure AD app registration with global admin permissions, and created secure audit logging. Successfully demonstrated AI-driven IT automation with proper security controls",
+      "date": "June 18, 2025"
+    },
+    {
+      "title": "Multi-Platform Identity System Integration and Debugging",
+      "challenge": "Password reset functionality failing across both Okta and Azure AD due to authentication issues, permission propagation delays, insufficient API privileges, and password complexity validation errors between different identity providers",
+      "solution": "Systematically debugged each platform: updated Azure client secrets, granted comprehensive Graph API permissions, fixed password generation to meet Okta requirements (mixed case, numbers, symbols), and implemented proper error handling. Created test scripts to isolate authentication vs authorization issues",
+      "date": "June 18, 2025"
+    },
+    {
       "title": "Enterprise-Grade Azure Security Monitoring with Real-Time Alerting",
       "challenge": "Infrastructure lacked comprehensive security monitoring and incident response capabilities, creating blind spots for potential threats and making it difficult to demonstrate professional-level cloud security skills",
       "solution": "Implemented full security monitoring stack with Log Analytics workspace, multi-channel alerting (email + SMS), KQL security queries, and diagnostic logging across all Azure resources. Created enterprise-grade incident response documentation and real-time threat detection covering privilege escalation, resource deletion, and security events",
@@ -29,7 +47,9 @@
       "challenge": "Index.html file was growing indefinitely with hardcoded learning items, causing slower page loads and harder maintenance as content accumulated over time",
       "solution": "Extracted all learning items to external JSON file with dynamic JavaScript loading. Maintains 7-item pagination while keeping HTML file lightweight and fast",
       "date": "June 6, 2025"
-    },
+    }
+  ],
+  "hidden": [
     {
       "title": "PowerShell Azure Integration with CI/CD Pipeline Automation",
       "challenge": "Needed to create a seamless sync between frontend learning timeline and Azure Blob Storage without manual intervention, while showcasing both PowerShell skills and DevOps automation",
@@ -41,9 +61,7 @@
       "challenge": "Portfolio had duplicate content between visual learning timeline and development journal archive, needed to demonstrate system integration rather than just isolated features",
       "solution": "Designed data flow where single source (HTML) feeds multiple consumers (visual timeline + structured JSON API). Shows progression from static content to live API, demonstrating full-stack architectural thinking",
       "date": "June 5, 2025"
-    }
-  ],
-  "hidden": [
+    },
     {
       "title": "Complex Git Merge Conflict Resolution with Archive Integration",
       "challenge": "Deployment blocked by divergent git histories and unrelated merge conflicts after force push occurred. Archive integration conflicted with remote changes across multiple files",
